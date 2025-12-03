@@ -41,7 +41,7 @@ This project uses speech recognition and text-to-speech(TTS) to provide a hands_
 1.  Create a virtual environment:
 
     ```bash
-    conda create -n jarvis python=3.9 -y
+    conda create -n jarvis python=3.11 -y
     ```
 
 2.  Activate virtual environment:
